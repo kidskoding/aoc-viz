@@ -9,7 +9,7 @@ Videos of Advent of Code solutions, made with the `/aoc-viz` skill (in `~/dotage
 - One subfolder per day, zero-padded: `day01/`, `day02/`, ...
   - 2015-2024 have 25 days (`day01`-`day25`).
   - 2025 onward has 12 days (`day01`-`day12`).
-- One video per day, covering example, part 1 and part 2 in one timeline. A day folder holds only `day01.mp4` (the video, under 20 MB) and `day01.gif` (6-second preview, 480px wide, under 3 MB).
+- One video per day, covering part 1 and part 2 on the real input in one timeline (no example beat). A day folder holds only `day01.mp4` (the video, under 20 MB) and `day01.gif` (6-second preview, 480px wide, under 3 MB).
 - Working files live in `work/aocYY/dayNN/`, which git ignores:
   - `scene.py` (draws the frames), `day01.cast` (the terminal recording; replay with `asciinema play`), `day01.states.json` (step data from the `--viz` driver), `notes.md` (each section's timestamps and the key idea), `puzzle.md` (puzzle text, context only)
   - only during a run, deleted after: `src/` (fresh copy of the solution plus recording lines and the driver), `build/` (compiled `src/`)
@@ -23,7 +23,7 @@ Videos of Advent of Code solutions, made with the `/aoc-viz` skill (in `~/dotage
 - Solution folders (`../aoc22`, `../aoc26`, ...) are read-only: never edit, build, or write anything in them. Copy the solution into `src/` fresh on every run and instrument only the copy.
 - Never copy input files into `src/`; read them from the solution folder's `input/`.
 - After each run, show the diff between the original solution files and the `src/` copy, then delete `src/` and `build/`.
-- Never show a real-input answer in a video, or anything it can be read off (a running product or total). The example's answer is in the puzzle text, so it may appear; solved parts get a gold star instead.
+- Never show an answer in a video, the example's included, or anything it can be read off (a running product or total). The payoff is the story's ending, like the crates loaded onto the train, plus a gold star per solved part.
 - No unnecessary comments in code. Don't write comments that restate what the code does; keep one only when it explains a why the code can't show, in one line.
 - Run every piece of human-facing text through `/humanizer`: words that appear in the video (titles, labels, status lines) and the README. Code shown on screen on purpose, like `freq["43"]++`, stays as code.
 - Empty day folders keep a `.gitkeep`; leave it there.

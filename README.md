@@ -1,6 +1,6 @@
 # aoc-viz
 
-These are videos of my Advent of Code solutions, drawn like a terminal. Each one replays what my code did: first on the puzzle's example, then on my real input for part 1 and part 2.
+These are videos of my Advent of Code solutions, drawn like a terminal. Each one replays what my code did on my puzzle input, part 1 and then part 2.
 
 ## 2026
 
