@@ -23,6 +23,7 @@ Videos of Advent of Code solutions, made with the `/aoc-viz` skill (in `~/dotage
 - Solution folders (`../aoc22`, `../aoc26`, ...) are read-only: never edit, build, or write anything in them. Copy the solution into `src/` fresh on every run and instrument only the copy.
 - Never copy input files into `src/`; read them from the solution folder's `input/`.
 - After each run, show the diff between the original solution files and the `src/` copy, then delete `src/` and `build/`.
+- Never show a real-input answer in a video, or anything it can be read off (a running product or total). The example's answer is in the puzzle text, so it may appear; solved parts get a gold star instead.
 - No unnecessary comments in code. Don't write comments that restate what the code does; keep one only when it explains a why the code can't show, in one line.
 - Run every piece of human-facing text through `/humanizer`: words that appear in the video (titles, labels, status lines) and the README. Code shown on screen on purpose, like `freq["43"]++`, stays as code.
 - Empty day folders keep a `.gitkeep`; leave it there.
