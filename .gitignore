@@ -1,0 +1,17 @@
+# Videos-only repo: ignore everything, then allow just the published files.
+/*
+/work/
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+
+!/aoc[0-9][0-9]/
+/aoc[0-9][0-9]/*
+!/aoc[0-9][0-9]/day[0-9][0-9]/
+/aoc[0-9][0-9]/day[0-9][0-9]/*
+!/aoc[0-9][0-9]/day[0-9][0-9]/.gitkeep
+!/aoc[0-9][0-9]/day[0-9][0-9]/day[0-9][0-9].mp4
+!/aoc[0-9][0-9]/day[0-9][0-9]/day[0-9][0-9].gif
+!/aoc[0-9][0-9]/day[0-9][0-9]/day[0-9][0-9]_p[12].mp4
+!/aoc[0-9][0-9]/day[0-9][0-9]/day[0-9][0-9]_p[12].gif
+
